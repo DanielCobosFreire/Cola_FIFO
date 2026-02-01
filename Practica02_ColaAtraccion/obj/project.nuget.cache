@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Mnesr8bL8Eg=",
+  "success": true,
+  "projectFilePath": "/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/Practica02_ColaAtraccion.csproj",
+  "expectedPackageFiles": [
+    "/Users/danielcofre/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/danielcofre/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/danielcofre/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.22/microsoft.netcore.app.host.osx-arm64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

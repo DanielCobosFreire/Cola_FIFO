@@ -1,0 +1,28 @@
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion.deps.json
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion.runtimeconfig.json
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion.dll
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion.pdb
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.GeneratedMSBuildEditorConfig.editorconfig
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.AssemblyInfoInputs.cache
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.AssemblyInfo.cs
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.csproj.CoreCompileInputs.cache
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.dll
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/refint/Practica02_ColaAtraccion.dll
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.pdb
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.genruntimeconfig.cache
+/Users/danielcofre/Downloads/Practica02_ColaAtraccion/obj/Debug/net8.0/ref/Practica02_ColaAtraccion.dll
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion.deps.json
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion.runtimeconfig.json
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion.dll
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/bin/Debug/net8.0/Practica02_ColaAtraccion.pdb
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.GeneratedMSBuildEditorConfig.editorconfig
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.AssemblyInfoInputs.cache
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.AssemblyInfo.cs
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.csproj.CoreCompileInputs.cache
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.dll
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/refint/Practica02_ColaAtraccion.dll
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.pdb
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/Practica02_ColaAtraccion.genruntimeconfig.cache
+/Users/danielcofre/Documents/U E A/UEA_3_S/ESTRUCTURA DE DATOS/C#/Practica02_ColaAtraccion/obj/Debug/net8.0/ref/Practica02_ColaAtraccion.dll
